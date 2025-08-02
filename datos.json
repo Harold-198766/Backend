@@ -1,0 +1,27 @@
+[
+  {
+    "codigo": "ABC123",
+    "pin": "1234",
+    "nombre": "Lidia Barillas",
+    "estado": "En Sentencia",
+    "materia": "Familia",
+    "proceso": "01053-2022-00452",
+    "audiencia": "Pendiente",
+    "documentos": [
+      "/uploads/demanda.pdf",
+      "/uploads/notificacion.pdf"
+    ]
+  },
+  {
+    "codigo": "XYZ789",
+    "pin": "5678",
+    "nombre": "Ana López",
+    "estado": "Finalizado",
+    "materia": "Civil",
+    "proceso": "Sentencia ejecutoriada",
+    "audiencia": "",
+    "documentos": [
+      "/uploads/demanda.pdf"
+    ]
+  }
+]

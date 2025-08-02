@@ -1,0 +1,36 @@
+{
+  "name": "pdf-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "description": "Portal web para clientes del bufete de abogados.",
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harold-198766/portal-cliente-bufete.git"
+  },
+  "keywords": [
+    "pdf",
+    "backend",
+    "express",
+    "nodejs",
+    "documentos",
+    "portal",
+    "cliente"
+  ],
+  "author": "Salvador Barillas",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Harold-198766/portal-cliente-bufete/issues"
+  },
+  "homepage": "https://github.com/Harold-198766/portal-cliente-bufete#readme"
+}
